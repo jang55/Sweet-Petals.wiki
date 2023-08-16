@@ -75,58 +75,80 @@ Returns all reviews
 * Method: “GET”
 * URL: “api/reviews”
 
-### GET A SERVER CHANNEL DETAILS BY ITS ID
+### GET A REVIEW DETAILS BY ITS ID
 
-Returns the details of a channel by its ID
+Returns the details of a review by its ID
 
 * Method: “GET”
-* URL: “api/channels/<int:id>”
+* URL: “api/reviews/<int:id>”
 
-### CREATE A SERVER CHANNEL
+### CREATE A REVIEW
 
-Creates and returns a new server channel
+Creates and returns a new review
 
 * Method: “POST”
-* URL: “api/server/<int:id>/channels”
+* URL: “api/reviews”
 
-### EDIT A SERVER CHANNEL
+### EDIT A REVIEW
 
-Updates and returns an existing server channel
+Updates and returns an existing review
 
 * Method: “PUT”
-* URL: “api/channels/<int:id>”
+* URL: “api/reviews/<int:id>”
 
-### DELETE A SERVER CHANNEL
+### DELETE A review
 
-Deletes an existing server channel
+Deletes an existing review
 
 * Method: “DELETE”
-* URL: “api/channels/<int:id>”
+* URL: “api/reviews/<int:id>”
 
-## LIVE CHAT (Chat Rooms)
+## RECIPES
 
 
-### GET A LIVE CHAT BY CHANNEL ID
+### GET ALL RECIPES
 
-Returns a live chat by channel Id
+Returns all recipes for the admin users
 
 * Method: “GET”
-* URL: “api/channels/<int:id>/messages”
+* URL: “api/recipes”
+
+### GET A RECIPE DETAILS BY ITS ID
+
+Returns details of a recipe by its id
+
+* Method: “GET”
+* URL: “api/recipes/<int:id>”
 
 
-### CREATE A LIVE CHAT
+### CREATE A RECIPE
 
-Creates and returns a live chat
+Creates and returns a recipe
 
 * Method: “POST”
-* URL: “api/channels/<int:id>/messages”
+* URL: “api/recipes”
 
-## DIRECT MESSAGES
+### EDIT A RECIPE
+
+Updates and returns an existing recipe
+
+* Method: “PUT”
+* URL: “api/recipe/<int:id>”
+
+### DELETE A RECIPE
+
+Deletes an existing recipe
+
+* Method: “DELETE”
+* URL: “api/recipes/<int:id>”
 
 
-### GET All DIRECT MESSAGES
+## MESSAGES
 
-Returns direct messages
+
+### GET All MESSAGES
+
+Returns messages
 
 * Method: “GET”
 * URL: “api/channels/<channelID>/messages”
