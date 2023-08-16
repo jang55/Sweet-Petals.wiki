@@ -56,9 +56,31 @@
 
 ### Create a order
 
-* As a logged in user, I want to be able to create an order buy filling out forms for either cupcakes, cookies, or cheesecakes. By clicking the submit buttons for the cart, it will create an order that was sent to the admin user.
+* As a logged in user, I want to be able to create an order buy filling out forms for either cupcakes, cookies, or cheesecakes. 
+   * Pressing submit on the form will add the form information into a cart/
+   * By clicking the submit buttons for the cart, it will create an order that was sent to the admin user.
+      * Items can be removed from the cart by pressing the remove button
 
 
 ### View orders
 
-* As a logged in admin user, 
+* As a logged in admin user, I can view all orders created in a list of orders
+
+* As a logged in user, I can view all the orders that I have created.
+
+
+### Update a order 
+
+* As a logged in user, I can select the order that I want to update and make changes to it.
+   * I am only allowed to make changes as long as the order is still 2 days prior before the pickup date or earlier
+   * A form should appear with the type of order you are wanting to update with it's field already prefilled and ready to edit.
+
+
+### Delete a order
+
+*As a logged in user, I can select the order that I want to delete by pressing the delete button
+   * If the order is within a two days of the pickup day and time, then you are not allowed to delete the order and a error message will appear.
+   * If an order is allowed to be deleted, a confirmation modal will appear.
+      * By clicking confirm, your order will be successfully deleted.
+      * By clicking cancel the modal will close and the order will be kept.
+   
