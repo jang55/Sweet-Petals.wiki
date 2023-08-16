@@ -1,3 +1,3 @@
-[⇦RETURN HOME](https://github.com/jang55/AirBnB-Clone/wiki)
+[◄RETURN HOME](https://github.com/jang55/AirBnB-Clone/wiki)
 
 d
