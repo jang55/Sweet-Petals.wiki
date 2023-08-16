@@ -37,3 +37,11 @@
 ## 5. Messages
 
 -   Logged in users can view, create, edit, delete messages with admin user
+
+
+
+## 6. Future Bonus features
+
+-   AWS
+-   Live Chat
+-   Payment system 
