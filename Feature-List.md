@@ -11,3 +11,29 @@
 -   Guests can only view the site
 -   Logged in users can create orders and make reviews for orders
 -   Logged out will be taken to landing page.
+
+
+## 2. Orders
+
+-   Logged in admin user can see all requested orders 
+-   Logged in users can create an order
+-   Logged in users and owner of the order can view there orders
+-   Logged in users and owner of the order can update or delete orders only 2 days prior or earlier
+-   Guest not logged in will not be able to create, read, update, or delete orders
+
+
+## 3. Reviews
+
+-   Everyone can view all reviews made
+-   Logged in admin users can delete reviews
+-   Logged in users can who has had ordered completed can create, update, delete there own reviews
+
+
+## 4. Recipes
+
+-   Logged in admin user can create, view, update, delete the recipes  
+
+
+## 5. Messages
+
+-   Logged in users can view, create, edit, delete messages with admin user
