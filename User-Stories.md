@@ -137,7 +137,7 @@
       * By clicking cancel, I will still see my original recipe without any changes I may have made.
 
 
-# Delete a recipe
+### Delete a recipe
 
 * As a logged in admin user, I can begin to delete a recipe by pressing on the delete button near my own review. 
    * A delete confirmation modal will appear before I can continue to delete my review
