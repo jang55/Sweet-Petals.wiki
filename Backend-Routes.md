@@ -1,6 +1,6 @@
 [◄RETURN HOME](https://github.com/jang55/Sweet-Petals/wiki)
 
-## AUTHENTICATION
+# AUTHENTICATION
 
 ### GET THE CURRENT USER
 * Method: "GET"
@@ -19,7 +19,7 @@
 * URL: “api/logout”
 
 
-## Orders
+# Orders
 
 
 ### GET ALL ORDERS
@@ -65,7 +65,7 @@ Deletes an existing order
 * URL: “api/orders/<int:id>”
 
 
-## REVIEWS
+# REVIEWS
 
 
 ### GET ALL reviews
@@ -103,7 +103,7 @@ Deletes an existing review
 * Method: “DELETE”
 * URL: “api/reviews/<int:id>”
 
-## RECIPES
+# RECIPES
 
 
 ### GET ALL RECIPES
@@ -143,7 +143,7 @@ Deletes an existing recipe
 * URL: “api/recipes/<int:id>”
 
 
-## MESSAGES (inbox or livechat)
+# MESSAGES (inbox or livechat)
 
 
 ### GET All MESSAGES
