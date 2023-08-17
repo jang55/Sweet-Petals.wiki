@@ -18,6 +18,7 @@
 * Method: ”DELETE”
 * URL: “api/logout”
 
+***
 
 # Orders
 
@@ -64,6 +65,7 @@ Deletes an existing order
 * Method: “DELETE”
 * URL: “api/orders/<int:id>”
 
+***
 
 # REVIEWS
 
@@ -102,6 +104,8 @@ Deletes an existing review
 
 * Method: “DELETE”
 * URL: “api/reviews/<int:id>”
+
+***
 
 # RECIPES
 
@@ -142,6 +146,7 @@ Deletes an existing recipe
 * Method: “DELETE”
 * URL: “api/recipes/<int:id>”
 
+***
 
 # MESSAGES (inbox or livechat)
 
