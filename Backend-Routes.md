@@ -51,6 +51,27 @@ Creates and returns a new order
 * Method: “POST”
 * URL: “api/orders”
 
+### CREATE A CUPCAKE ORDER
+
+Creates and returns a new cupcake order
+
+* Method: “POST”
+* URL: “api/orders/cupcakes”
+
+### CREATE A CHEESECAKE ORDER
+
+Creates and returns a new cheesecake order
+
+* Method: “POST”
+* URL: “api/orders/cheesecakes”
+
+### CREATE A COOKIE ORDER
+
+Creates and returns a new cookie order
+
+* Method: “POST”
+* URL: “api/orders/cookies”
+
 ### EDIT A ORDER
 
 Updates and returns an existing order
@@ -58,12 +79,54 @@ Updates and returns an existing order
 * Method: “PUT”
 * URL: “api/orders/<int:id>”
 
+### EDIT A CUPCAKE ORDER
+
+Updates and returns an existing cupecake order
+
+* Method: “PUT”
+* URL: “api/orders/<int:id>/cupcakes/<int:id>”
+
+### EDIT A COOKIE ORDER
+
+Updates and returns an existing cookie order
+
+* Method: “PUT”
+* URL: “api/orders/<int:id>/cookies/<int:id>”
+
+### EDIT A CHEESECAKE ORDER
+
+Updates and returns an existing cheesecake order
+
+* Method: “PUT”
+* URL: “api/orders/<int:id>/cheesecakes/<int:id>”
+
 ### DELETE A ORDER
 
 Deletes an existing order
 
 * Method: “DELETE”
 * URL: “api/orders/<int:id>”
+
+### DELETE A CUPCAKE ORDER
+
+Deletes an existing cupcake order
+
+* Method: “DELETE”
+* URL: “api/orders/<int:id>/cupcakes/<int:id>”
+
+### DELETE A CHEESECAKE ORDER
+
+Deletes an existing cheesecake order
+
+* Method: “DELETE”
+* URL: “api/orders/<int:id>/cheesecakes/<int:id>”
+
+### DELETE A COOKIE ORDER
+
+Deletes an existing cookie order
+
+* Method: “DELETE”
+* URL: “api/orders/<int:id>/cookie/<int:id>”
 
 ***
 
