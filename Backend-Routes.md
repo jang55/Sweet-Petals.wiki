@@ -4,19 +4,19 @@
 
 ### GET THE CURRENT USER
 * Method: "GET"
-* URL: "api/auth"
+* URL: "api/currentUser"
 
 ### LOGIN A USER
 * Method: "POST"
-* URL: "api/auth/login"
+* URL: "api/login"
 
 ### SIGNUP A USER
 * Method: "POST"
-* URL: "api/auth/signup"
+* URL: "api/signup"
 
 ### LOG OUT A USER
 * Method: ”DELETE”
-* URL: “api/auth/logout”
+* URL: “api/logout”
 
 
 ## Orders
@@ -143,34 +143,27 @@ Deletes an existing recipe
 * URL: “api/recipes/<int:id>”
 
 
-## MESSAGES
+## MESSAGES (inbox or livechat)
 
 
 ### GET All MESSAGES
 
-Returns messages
+Returns all messages
 
 * Method: “GET”
-* URL: “api/channels/<channelID>/messages”
+* URL: “api/messages”
 
-### GET A DIRECT MESSAGE BY ITS ID
+### GET A DIRECT MESSAGE BY A USER ID
 
-Returns the details of a message by its ID
+Returns the details of a message by a user ID
 
 * Method: “GET”
-* URL: “api/messages/<int: id>”
+* URL: “api/users/<int:id>/messages”
 
 ### CREATE A DIRECT MESSAGE
 
 Creates and returns a direct message
 
 * Method: “POST”
-* URL: “api/channels/<int:id>/messages”
+* URL: “api/users/<int:id>/messages”
 
-
-### DELETE A DIRECT MESSAGE
-
-Deletes an existing direct message
-
-* Method: “DELETE”
-* URL: “api/messages/<int:id>”
