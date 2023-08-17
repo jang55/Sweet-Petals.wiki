@@ -4,19 +4,19 @@
 
 ### GET THE CURRENT USER
 * Method: "GET"
-* URL: "api/currentUser"
+* URL: "api/auth"
 
 ### LOGIN A USER
 * Method: "POST"
-* URL: "api/login"
+* URL: "api/auth/login"
 
 ### SIGNUP A USER
 * Method: "POST"
-* URL: "api/signup"
+* URL: "api/auth/signup"
 
 ### LOG OUT A USER
 * Method: ”DELETE”
-* URL: “api/logout”
+* URL: “api/auth/logout”
 
 ***
 
