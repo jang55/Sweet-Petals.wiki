@@ -15,7 +15,7 @@
 * URL: "api/auth/signup"
 
 ### LOG OUT A USER
-* Method: ”DELETE”
+* Method: ”GET”
 * URL: “api/auth/logout”
 
 ***
