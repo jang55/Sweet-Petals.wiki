@@ -140,6 +140,13 @@ Returns all reviews
 * Method: “GET”
 * URL: “api/reviews”
 
+### GET ALL USERS reviews
+
+Returns all users reviews
+
+* Method: “GET”
+* URL: “api/users/reviews”
+
 ### GET A REVIEW DETAILS BY ITS ID
 
 Returns the details of a review by its ID
