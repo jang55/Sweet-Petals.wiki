@@ -56,21 +56,21 @@ Creates and returns a new order
 Creates and returns a new cupcake order
 
 * Method: “POST”
-* URL: “api/orders/cupcakes”
+* URL: “api/orders/<int:id>/cupcakes”
 
 ### CREATE A CHEESECAKE ORDER
 
 Creates and returns a new cheesecake order
 
 * Method: “POST”
-* URL: “api/orders/cheesecakes”
+* URL: “api/orders/<int:id>/cheesecakes”
 
 ### CREATE A COOKIE ORDER
 
 Creates and returns a new cookie order
 
 * Method: “POST”
-* URL: “api/orders/cookies”
+* URL: “api/orders/<int:id>/cookies”
 
 ### EDIT A ORDER
 
