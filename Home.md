@@ -23,10 +23,4 @@
 
 > All API Routes that is used to interact with the database in the backend
 
-***
 
-[Redux State](https://github.com/jang55/Sweet-Petals/wiki/Redux-State)
-
-> Shows the layout of how the redux state is in the frontend
-
-***
