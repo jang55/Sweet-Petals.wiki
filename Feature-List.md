@@ -36,12 +36,14 @@
 
 ## 5. Messages
 
--   Logged in users can view, create, edit, delete messages with admin user
+-   Logged in users can view and create messages with admin user
 
 
+## 6. Additional features
+-   AWS for image uploads for reviews
+-   Live Chat using FlaskSocket.io when messaging
+-   Notifications for admin users when receiving messages or new orders. Notifications for users messages when receiving orders from admin.
 
-## 6. Future Bonus features
+## 7. Future Bonus features
 
--   AWS
--   Live Chat
 -   Payment system 
